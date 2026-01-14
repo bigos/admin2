@@ -23,7 +23,7 @@ file:~/Programming/Ruby/admin2/Gemfile::1
 rbenv gemset create 3.4.7 admin2
 rbenv gemset list
 rbenv gemset active
-gem install rails
+gem install rails -v='8.1.1'
 rails new admin2
 #+end_example
 
